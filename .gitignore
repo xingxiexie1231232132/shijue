@@ -1,0 +1,13 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本地环境与构建输出
+.venv/
+venv/
+dist/
+build/
+
+# 编辑器及系统临时文件
+.DS_Store
+Thumbs.db
