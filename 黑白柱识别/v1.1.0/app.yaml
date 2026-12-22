@@ -1,0 +1,22 @@
+id: a2
+name: 黑白柱2
+version: 1.1.0
+author: 'y'
+icon: ''
+desc: 'K 题视觉建图与 UART3 路径规划'
+files:
+  - app.yaml
+  - canvas.py
+  - config.py
+  - main.py
+  - planner.py
+  - protocol.py
+  - state.py
+  - theme.py
+  - uart_link.py
+  - ui.py
+  - vision.py
+  - yolo.py
+  - models/bwz_yolo11.mud
+  - models/bwz_raw_npu.axmodel
+  - models/bwz_raw_vnpu.axmodel
