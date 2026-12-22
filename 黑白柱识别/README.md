@@ -30,6 +30,6 @@
 | [uart_link.py](./v1.1.0/uart_link.py) / [protocol.py](./v1.1.0/protocol.py) | 通讯模块 |
 | [models/bwz_yolo11.mud](./v1.1.0/models/bwz_yolo11.mud) | 模型描述文件 |
 
-该版本针对 MaixCAM2。归档源码、元数据和模型描述文件；两个 AXModel 权重没有入库，需使用合法取得的对应原模型。原源码中关于参考项目 Auto_Hide_Car 的版权注记保留。尚未在设备上验证本次归档。
+该版本针对 MaixCAM2。源码、元数据、模型描述文件，以及对应的 NPU 与 VNPU AXModel 权重均已归档。请保持同一版本的模型文件配套。原源码中关于参考项目 Auto_Hide_Car 的版权注记保留。尚未在设备上验证本次归档。
 
 [返回项目总览](../README.md)

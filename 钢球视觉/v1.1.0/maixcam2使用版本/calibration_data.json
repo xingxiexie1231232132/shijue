@@ -1,0 +1,46 @@
+{
+    "axis_end":  [
+                     291,
+                     138
+                 ],
+    "axis_end_cm":  12.5,
+    "axis_start":  [
+                       26,
+                       138
+                   ],
+    "axis_start_cm":  -12.5,
+    "ball_diameter_cm":  1,
+    "camera_height_cm":  17.6,
+    "pipe_bounds":  [
+                        26,
+                        130,
+                        291,
+                        147
+                    ],
+    "pipe_inner_rgb_high":  [
+                                185,
+                                205,
+                                175
+                            ],
+    "pipe_inner_rgb_low":  [
+                               35,
+                               45,
+                               25
+                           ],
+    "pipe_outer_rgb_high":  [
+                                255,
+                                255,
+                                255
+                            ],
+    "pipe_outer_rgb_low":  [
+                               125,
+                               125,
+                               125
+                           ],
+    "reference_height":  256,
+    "reference_pixels_per_cm":  10.6,
+    "reference_width":  320,
+    "ruler_max_cm":  5,
+    "ruler_min_cm":  -5,
+    "schema_version":  3
+}
